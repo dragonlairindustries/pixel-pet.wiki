@@ -42,7 +42,7 @@ Welcome to the pixel-pet wiki!
 │   └── styles.css            # Main CSS file for styling
 ├── js/                       # Folder for JavaScript files
 │   ├── event-listeners.js    # JavaScript for handling events
-│   └──
+│   └── script.js.            # Base JS Script
 ├── components/               # Folder for reusable components
 │   ├── header.html            # Header component
 │   ├── footer.html            # Footer component

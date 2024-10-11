@@ -34,8 +34,6 @@ Welcome to the pixel-pet wiki!
 - Invite Jess as a collaborator ✅
 - Invite Preston as a collaborator 
 
-### File Structure
-
 # File Structure
 ```
 /pixel-pet-game/

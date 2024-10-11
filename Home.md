@@ -10,6 +10,7 @@ Welcome to the pixel-pet wiki!
   - Dragon lives in a lair or cave
   - Dragon is green
   - Visual changes based on health status
+  - Jess mentioned rarity (interesting idea)
 
 ### Game Mechanics
 - **Stats**:

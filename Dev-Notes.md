@@ -1,7 +1,3 @@
-Welcome to the pixel-pet wiki!
-
-# Project Notes
-
 ### Libraries Allowed: 
 - **Animation libraries** 
 - **Font Awesome**

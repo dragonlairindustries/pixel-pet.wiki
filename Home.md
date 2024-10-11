@@ -36,20 +36,24 @@ Welcome to the pixel-pet wiki!
 
 ### File Structure
 
-/pixel-pet-game/ 
-├── index.html                # Main HTML page for the game 
-├── css/                      # Folder for CSS styles 
-│   └── styles.css            # Main CSS file for styling 
-├── js/                       # Folder for JavaScript files 
-│   ├── event-listeners.js    # JavaScript for handling events 
-│   └── animations.js          # JavaScript for animations 
-├── components/               # Folder for reusable components 
-│   ├── header.html            # Header component 
-│   ├── footer.html            # Footer component 
-│   
-├── assets/                   # Folder for game assets 
-│   ├── images/                # Folder for images 
-│   │   └── dragon.png         # Image of the dragon 
-│   
-│       
-├── README.md                 # Project overview and setup instructions 
+# File Structure
+```
+/pixel-pet-game/
+├── index.html                # Main HTML page for the game
+├── css/                      # Folder for CSS styles
+│   └── styles.css            # Main CSS file for styling
+├── js/                       # Folder for JavaScript files
+│   ├── event-listeners.js    # JavaScript for handling events
+│   └──
+├── components/               # Folder for reusable components
+│   ├── header.html            # Header component
+│   ├── footer.html            # Footer component
+│   └──
+├── assets/                   # Folder for game assets
+│   ├── images/                # Folder for images
+│   │   └── dragon.png         # Image of the dragon
+│   └──
+│    
+├── README.md                 # Project overview and setup instructions
+└── LICENSE                   # License information for the project
+```

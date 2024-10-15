@@ -33,22 +33,21 @@
 
 # File Structure
 ```
-/pixel-pet-game/
-├── index.html                # Main HTML page for the game
-├── css/                      # Folder for CSS styles
-│   └── styles.css            # Main CSS file for styling
-├── js/                       # Folder for JavaScript files
-│   ├── event-listeners.js    # JavaScript for handling events
-│   └── script.js             # Base JS Script
-├── components/               # Folder for reusable components
-│   ├── header.html            # Header component
-│   ├── footer.html            # Footer component
-│   └──
-├── assets/                   # Folder for game assets
-│   ├── images/                # Folder for images
-│   │   └── dragon.png         # Image of the dragon
-│   └──
-│    
-├── README.md                 # Project overview and setup instructions
-└── LICENSE                   # License information for the project
+➜  pixel-pet git:(staging) tree
+.
+├── README.md
+├── assets
+│   └── 600x400-placeholder.svg
+├── css
+│   ├── footer.css
+│   ├── global.css
+│   └── header.css
+├── html
+│   ├── about-us.html
+│   ├── high-score.html
+│   └── play-game.html
+├── index.html
+├── issue_template.yml
+└── js
+    └── global.js
 ```

@@ -1,4 +1,4 @@
-# Sprint Goals - Week - Monday, Oct/14/2024
+# Sprint Goals
 
 ## Objective
 Focus on styling, navigation, and game logic planning for the week. Break down tasks and assign issues for tracking progress.
